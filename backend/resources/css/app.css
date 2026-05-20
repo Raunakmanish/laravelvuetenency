@@ -1,0 +1,34 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    color-scheme: light;
+    --bg: #f4efe7;
+    --bg-accent: #e6dac7;
+    --surface: rgba(255, 252, 247, 0.86);
+    --surface-strong: #fffaf2;
+    --line: rgba(86, 61, 37, 0.18);
+    --text: #1f1a17;
+    --muted: #6a5b50;
+    --primary: #a2471c;
+    --primary-deep: #7d3411;
+    --success: #1f7a4b;
+    --danger: #b42318;
+    --shadow: 0 28px 70px rgba(80, 44, 14, 0.15);
+    font-family: "Instrument Sans", "Segoe UI", sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top left, rgba(162, 71, 28, 0.16), transparent 28%),
+        radial-gradient(circle at bottom right, rgba(31, 122, 75, 0.12), transparent 24%),
+        linear-gradient(135deg, var(--bg), #fbf7f1 44%, var(--bg-accent));
+    color: var(--text);
+}
+
+a {
+    color: inherit;
+}
